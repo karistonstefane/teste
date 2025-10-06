@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Loja</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Flickity CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">LOGO</a>
+            <nav class="main-nav" data-js="nav">
+                <ul>
+                    <li><a href="#">Shop All</a></li>
+                    <li><a href="#">New In</a></li>
+                    <li><a href="#">Collections</a></li>
+                    <li><a href="#">Trends</a></li>
+                    <li><a href="#">Sale</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="#"><img src="https://placehold.co/24x24/2d3e50/ffffff?text=S" alt="Ícone de Busca"></a>
+                <a href="#"><img src="https://placehold.co/24x24/2d3e50/ffffff?text=U" alt="Ícone de Usuário"></a>
+                <a href="#"><img src="https://placehold.co/24x24/2d3e50/ffffff?text=C" alt="Ícone de Carrinho"></a>
+            </div>
+            <button class="hamburger" data-js="hamburger" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Fullbanner Slider -->
+        <section class="fullbanner">
+            <div class="main-carousel" data-flickity='{ "cellAlign": "left", "contain": true, "prevNextButtons": true, "pageDots": true, "wrapAround": true, "autoPlay": 5000 }'>
+                <div class="carousel-cell" style="background-image: url('https://picsum.photos/1920/800?random=1');"></div>
+                <div class="carousel-cell" style="background-image: url('https://picsum.photos/1920/800?random=2');"></div>
+                <div class="carousel-cell" style="background-image: url('https://picsum.photos/1920/800?random=3');"></div>
+            </div>
+        </section>
+
+        <!-- Coleção -->
+        <section class="collection-section section-padding">
+            <div class="container grid-2-cols">
+                <div class="collection-image">
+                    <img src="https://picsum.photos/600/750?random=4" alt="Modelo vestindo roupa da nova coleção">
+                </div>
+                <div class="collection-content">
+                    <h2>Coleção Verão 2023</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus mi eu convallis rhoncus. Aliquam erat volutpat. Ut cursus, lacus vitae suscipit iaculis, nunc purus convallis ligula, quis rhoncus turpis venenatis eget.</p>
+                    <a href="#" class="btn">Shop Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Produtos -->
+        <section class="products-section section-padding">
+            <div class="container">
+                <div class="product-grid">
+                    <!-- Produto 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://picsum.photos/400/500?random=5" alt="Sapato Verde">
+                            <span class="badge">SALE</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Sapato Verde</h3>
+                            <p class="price">R$ 400,00</p>
+                        </div>
+                    </div>
+                    <!-- Produto 2 -->
+                    <div class="product-card">
+                         <div class="product-image">
+                            <img src="https://picsum.photos/400/500?random=6" alt="Sapato Verde">
+                            <span class="badge">SALE</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Sapato Verde</h3>
+                            <p class="price">R$ 400,00</p>
+                        </div>
+                    </div>
+                    <!-- Produto 3 -->
+                    <div class="product-card">
+                         <div class="product-image">
+                            <img src="https://picsum.photos/400/500?random=7" alt="Sapato Verde">
+                        </div>
+                        <div class="product-info">
+                            <h3>Sapato Verde</h3>
+                            <p class="price">R$ 400,00</p>
+                        </div>
+                    </div>
+                    <!-- Produto 4 -->
+                    <div class="product-card">
+                         <div class="product-image">
+                            <img src="https://picsum.photos/400/500?random=8" alt="Sapato Verde">
+                        </div>
+                        <div class="product-info">
+                            <h3>Sapato Verde</h3>
+                            <p class="price">R$ 400,00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner Secundário -->
+        <section class="secondary-banner section-padding" style="background-image: url('https://picsum.photos/1920/600?random=9');">
+            <div class="container">
+                <div class="banner-content">
+                    <h2>Título</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus mi eu convallis rhoncus. Aliquam erat volutpat. Ut cursus lacus vitae.</p>
+                    <a href="#" class="btn btn-light">Shop Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gift Card e Quem Usa -->
+        <section class="info-section section-padding">
+            <div class="container grid-2-cols">
+                <div class="info-card" style="background-image: url('https://picsum.photos/800/500?random=10');">
+                    <div class="info-content">
+                        <h3>Gift Card</h3>
+                        <p>Presenteie a uma pessoa especial com os nossos produtos.</p>
+                        <a href="#" class="btn btn-light">Shop Now</a>
+                    </div>
+                </div>
+                 <div class="info-card" style="background-image: url('https://picsum.photos/800/500?random=11');">
+                    <div class="info-content">
+                        <h3>Quem Usa</h3>
+                        <p>Veja os exemplos de famosas então usando!</p>
+                        <a href="#" class="btn btn-light">Veja Mais</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer section-padding">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Categorias</h4>
+                    <ul>
+                        <li><a href="#">Item 01</a></li>
+                        <li><a href="#">Item 02</a></li>
+                        <li><a href="#">Item 03</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Conteúdo</h4>
+                    <ul>
+                        <li><a href="#">Sobre nós</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Social</h4>
+                    <ul>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Tiktok</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><a href="#">Email</a></li>
+                        <li><a href="#">Telefone</a></li>
+                        <li><a href="#">Endereço</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Marca do cliente - CNPJ: 00.000.000/0000-00 ® Todos os direitos reservados. 2023</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Flickity JS -->
+    <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
